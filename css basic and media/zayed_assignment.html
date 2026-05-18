@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS First Assignment</title>
+</head>
+<body>
+ 
+
+<head>
+    <title>My First Styled Web Page</title>
+
+    <style>
+        /* Page Styling */
+        body {
+            background-color: lightblue;
+           
+            text-align: center;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #mainHeading {
+            color: blue;
+            font-size: 30px;
+        }
+
+        /* Class Selector */
+        .intro {
+            color: gray;
+            font-size: 18px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        /* Box Section */
+        .box {
+            width: 300px;
+            height: 200px;
+            background-color: lightyellow;
+            border: 2px solid black;
+           
+        }
+
+        /* Button Styling */
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+           
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        /* Media Section */
+        .media-section {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Heading -->
+    <h1 id="mainHeading">My First Styled Web Page</h1>
+
+    <!-- Introduction Paragraph -->
+    <p class="intro">
+        Helo,  My name is Zayed Hanif Khan. I am a student who enjoys learning 
+        web development and technology. I like exploring graphic designing, 
+        UI/UX design, and improving my programming skills every day.
+    </p>
+
+    <!-- Box Model -->
+    <div class="box">
+        CSS Box Model
+    </div>
+
+    <!-- Button -->
+    <button>Click Me</button>
+
+    <!-- YouTube Video -->
+    <div class="media-section">
+        <h2>YouTube Video</h2>
+
+        <iframe width="400" height="250"
+            src="https://www.youtube.com/embed/tgbNymZ7vqY">
+        </iframe>
+    </div>
+
+    <!-- Local Video (Optional Bonus) -->
+    <div class="media-section">
+        <h2>Local Video</h2>
+
+        <video width="400" controls>
+            <source src="local video.mp4" type="video/mp4" width ="300px" controls>
+            Your browser does not support video.
+        </video>
+    </div>
+
+    <!-- Audio File -->
+    <div class="media-section">
+        <h2>Audio File</h2>
+
+        <audio controls>
+            <source src="audio.mp3" type="audio/mpeg">
+          
+        </audio>
+    </div>
+
+
+
+</body>
+</html>
